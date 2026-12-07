@@ -57,6 +57,7 @@ My Leetcode Solutions
 | [0771-jewels-and-stones](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0806-number-of-lines-to-write-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -144,11 +145,13 @@ My Leetcode Solutions
 | ------- |
 | [0392-is-subsequence](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0392-is-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3693-climbing-stairs-ii](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3693-climbing-stairs-ii) |
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Bracket Sequences
