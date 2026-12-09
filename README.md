@@ -20,6 +20,7 @@ My Leetcode Solutions
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1882-process-tasks-using-servers) |
 | [2256-minimum-average-difference](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -61,6 +62,7 @@ My Leetcode Solutions
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3884-first-matching-character-from-both-ends) |
@@ -86,6 +88,7 @@ My Leetcode Solutions
 | [0013-roman-to-integer](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0013-roman-to-integer) |
 | [0771-jewels-and-stones](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0804-unique-morse-code-words) |
+| [2301-match-substring-after-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2747-count-zero-request-servers) |
 ## Sliding Window
 |  |
@@ -189,4 +192,8 @@ My Leetcode Solutions
 | [0511-game-play-analysis-i](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0511-game-play-analysis-i) |
 | [0577-employee-bonus](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0577-employee-bonus) |
 | [0627-swap-sex-of-employees](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0627-swap-sex-of-employees) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
