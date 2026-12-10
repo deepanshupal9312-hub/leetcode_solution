@@ -20,6 +20,7 @@ My Leetcode Solutions
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1882-process-tasks-using-servers) |
 | [2256-minimum-average-difference](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2747-count-zero-request-servers) |
@@ -73,6 +74,7 @@ My Leetcode Solutions
 | [0682-baseball-game](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0682-baseball-game) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
@@ -88,6 +90,7 @@ My Leetcode Solutions
 | [0013-roman-to-integer](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0013-roman-to-integer) |
 | [0771-jewels-and-stones](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0804-unique-morse-code-words) |
+| [2295-replace-elements-in-an-array](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2747-count-zero-request-servers) |
 ## Sliding Window
