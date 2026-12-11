@@ -35,6 +35,7 @@ My Leetcode Solutions
 | [0392-is-subsequence](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -67,6 +68,7 @@ My Leetcode Solutions
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
