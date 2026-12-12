@@ -29,6 +29,7 @@ My Leetcode Solutions
 | [3364-minimum-positive-sum-subarray](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3693-climbing-stairs-ii](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3693-climbing-stairs-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -49,6 +50,7 @@ My Leetcode Solutions
 | [2567-minimum-score-by-changing-two-elements](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -125,6 +127,7 @@ My Leetcode Solutions
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Depth-First Search
 |  |
@@ -163,6 +166,7 @@ My Leetcode Solutions
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Bracket Sequences
 |  |
