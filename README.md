@@ -20,6 +20,7 @@ My Leetcode Solutions
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2301-match-substring-after-replacement) |
@@ -90,6 +91,7 @@ My Leetcode Solutions
 | ------- |
 | [0020-valid-parentheses](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/0682-baseball-game) |
+| [2104-sum-of-subarray-ranges](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
@@ -217,4 +219,8 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2301-match-substring-after-replacement) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/deepanshupal9312-hub/leetcode_solution/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
